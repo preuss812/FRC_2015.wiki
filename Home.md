@@ -16,4 +16,4 @@
 * [FRC Web Scout](https://github.com/terabyte128/frc-scout-2014)
 
 #### Development History
-The Midnight Mechanics work outside of school hours from 4pm to 5:15pm each day with a few build parties on Saturday's throughout the FRC season. That's not much time to design, build, and debug a robot! You'll find our development history on our [timeline|timeline] page.
+The Midnight Mechanics work outside of school hours from 4pm to 5:15pm each day with a few build parties on Saturday's throughout the FRC season. That's not much time to design, build, and debug a robot! You'll find our development history on our [[timeline page|timeline]].
