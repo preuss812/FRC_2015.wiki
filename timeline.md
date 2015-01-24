@@ -1,4 +1,4 @@
-## Focus areas
+## TODO List
 - setup arduino as external i/o controller
 - use the Button class instead of getraw button methods
 - review shaft encoder reset, ratings, values
