@@ -1,11 +1,3 @@
-## TODO List
-- setup arduino as external i/o controller
-- use the Button class instead of getraw button methods
-- review shaft encoder reset, ratings, values
-- study WPIlib PID controller code
-- design PID w/encoders & gyro
-- connect spike and prove out control
-
 ## Development Timeline
 2015-01-23
 - shaft encoders are wired, objects created, ratings read and displayed
