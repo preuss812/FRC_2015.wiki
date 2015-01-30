@@ -1,4 +1,10 @@
 ## Development Timeline
+2015-01-29
+- changed code to command mode
+- button class working and it debounces
+- encoder data retrieval working
+- spike/relay control working
+
 2015-01-23
 - shaft encoders are wired, objects created, ratings read and displayed
 - git integration setup
