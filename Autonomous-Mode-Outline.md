@@ -26,3 +26,4 @@ Objective: pick up a trash can and move the robot with the can into the autonomo
   * If we start in the center, turn either way, or decide based on what our alliances are doing.
   * The reason for differnt turning directions is to position the arm and tote we are carrying away from the other alliance members so that they don't damage us.
 * We do not need to place the can on the floor for it to score points. This is optional. 
+* Stop and hold position.
