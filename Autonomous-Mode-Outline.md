@@ -1,7 +1,7 @@
 Objective: pick up a trash can and move the robot with the can into the autonomous landfill area without going into the landfill itself (penalty??)
 
-* Drive straight to the can (we may position the bot next to the can as its initial position)
-  * reset encoders
+1 Drive straight to the can (we may position the bot next to the can as its initial position)
+  1 reset encoders
   * reset gyro
   * initialize PID
   * set drive speed
